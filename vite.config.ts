@@ -36,6 +36,8 @@ export default defineConfig({
         // Pré-carrega tudo, inclusive o jsPDF (carregado sob demanda), para o PDF funcionar offline.
         globPatterns: ['**/*.{js,css,html,svg,png,ico,webmanifest}'],
         navigateFallback: 'index.html',
+        // Abrir /robots.txt ou /llms.txt no navegador deve mostrar o arquivo, não o app.
+        navigateFallbackDenylist: [/\.txt$/],
         cleanupOutdatedCaches: true,
       },
     }),

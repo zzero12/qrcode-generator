@@ -1,0 +1,43 @@
+# Gerador de QR Code
+
+> Ferramenta web gratuita para gerar QR codes personalizados e baixar em PNG, SVG, JPEG, WebP ou PDF. Roda 100% no navegador: nenhum dado é enviado para servidores. Funciona offline depois da primeira visita e pode ser instalada como app (PWA).
+
+Site: https://qrcode.zero12.net.br/
+Idioma da interface: português (Brasil).
+
+## Tipos de conteúdo
+
+- Link (URL)
+- Texto livre
+- Wi-Fi: nome da rede (SSID), senha, segurança (WPA/WPA2/WPA3, WEP ou sem senha) e rede oculta; quem escaneia se conecta sem digitar a senha
+- E-mail: destinatário, assunto e mensagem
+- Telefone
+- SMS: número e mensagem
+- Contato (vCard): nome, sobrenome, telefone, e-mail, empresa, cargo e site
+
+## Personalização
+
+- Cor dos pontos e do fundo, com opção de fundo transparente
+- Formato dos pontos e dos cantos
+- Tamanho de 128 a 2048 px e margem ajustável
+- Nível de correção de erro
+- Logo no centro do QR code
+- Tema claro e escuro
+
+## Exportação
+
+- Download em PNG, SVG, JPEG, WebP e PDF
+- Copiar a imagem para a área de transferência
+
+## Privacidade
+
+- Todo o processamento acontece no navegador do usuário
+- Sem cadastro, sem login e sem envio de dados
+- QR codes estáticos: não expiram e não passam por redirecionamento
+
+## Uso
+
+1. Acesse https://qrcode.zero12.net.br/
+2. Escolha o tipo de conteúdo e preencha os campos
+3. Ajuste cores, formatos e logo
+4. Baixe no formato desejado
