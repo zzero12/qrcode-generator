@@ -18,7 +18,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # O repositório usa SHA-256 e o actions/checkout ainda não suporta esse formato,
+      # então o código é clonado direto com git (repo público, não precisa de token).
+      - name: Checkout (SHA-256)
+        run: |
+          git clone --depth 1 --branch "${GITHUB_REF_NAME}" "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" .
+          git log -1 --oneline
       - uses: actions/setup-node@v4
         with:
           node-version: 24
