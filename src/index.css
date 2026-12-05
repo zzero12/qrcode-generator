@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Ajusta barras de rolagem e controles nativos (select, color picker) ao tema escolhido. */
+:root { color-scheme: light; }
+:root.dark { color-scheme: dark; }
