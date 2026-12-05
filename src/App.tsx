@@ -56,7 +56,16 @@ export default function App() {
       </main>
 
       <footer className="mt-10 text-center text-xs text-slate-500">
-        Nada é enviado para servidores: os QR codes são gerados no seu navegador e o app funciona offline.
+        <p>Nada é enviado para servidores: os QR codes são gerados no seu navegador e o app funciona offline.</p>
+        <p className="mt-2">
+          Um projeto{' '}
+          <a
+            href="https://zero12.net.br"
+            className="font-medium text-indigo-600 underline-offset-2 hover:underline dark:text-indigo-400"
+          >
+            zero12.net.br
+          </a>
+        </p>
       </footer>
       <PwaToast />
     </div>
